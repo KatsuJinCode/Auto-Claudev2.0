@@ -251,7 +251,7 @@ async def _run_claude(
 
 
 # Default model for Gemini agent
-DEFAULT_GEMINI_MODEL = "gemini-2.5-pro"
+DEFAULT_GEMINI_MODEL = "gemini-3-flash-preview"
 
 
 async def _run_gemini(
@@ -271,7 +271,7 @@ async def _run_gemini(
     Args:
         prompt: The message to send to Gemini
         project_dir: Working directory for the agent session
-        model: Gemini model to use (defaults to gemini-2.5-pro)
+        model: Gemini model to use (defaults to gemini-3-flash-preview)
         session_id: Optional session ID to resume a previous conversation
         system_prompt: System prompt (set via GEMINI_SYSTEM_PROMPT env var)
 

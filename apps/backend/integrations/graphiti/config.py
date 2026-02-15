@@ -42,7 +42,7 @@ Environment Variables:
 
     # Google AI
     GOOGLE_API_KEY: Required for Google provider
-    GOOGLE_LLM_MODEL: Model for LLM (default: gemini-2.0-flash)
+    GOOGLE_LLM_MODEL: Model for LLM (default: gemini-3-flash-preview)
     GOOGLE_EMBEDDING_MODEL: Model for embeddings (default: text-embedding-004)
 
     # Ollama (local)
@@ -140,7 +140,7 @@ class GraphitiConfig:
 
     # Google AI settings (LLM and embeddings)
     google_api_key: str = ""
-    google_llm_model: str = "gemini-2.0-flash"
+    google_llm_model: str = "gemini-3-flash-preview"
     google_embedding_model: str = "text-embedding-004"
 
     # OpenRouter settings (multi-provider aggregator)
@@ -199,7 +199,7 @@ class GraphitiConfig:
 
         # Google AI settings
         google_api_key = os.environ.get("GOOGLE_API_KEY", "")
-        google_llm_model = os.environ.get("GOOGLE_LLM_MODEL", "gemini-2.0-flash")
+        google_llm_model = os.environ.get("GOOGLE_LLM_MODEL", "gemini-3-flash-preview")
         google_embedding_model = os.environ.get(
             "GOOGLE_EMBEDDING_MODEL", "text-embedding-004"
         )

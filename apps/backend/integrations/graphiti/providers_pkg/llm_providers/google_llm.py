@@ -18,7 +18,7 @@ if TYPE_CHECKING:
 
 
 # Default model for Google LLM
-DEFAULT_GOOGLE_LLM_MODEL = "gemini-2.0-flash"
+DEFAULT_GOOGLE_LLM_MODEL = "gemini-3-flash-preview"
 
 
 class GoogleLLMClient:
@@ -34,7 +34,7 @@ class GoogleLLMClient:
 
         Args:
             api_key: Google AI API key
-            model: Model name (default: gemini-2.0-flash)
+            model: Model name (default: gemini-3-flash-preview)
         """
         try:
             import google.generativeai as genai

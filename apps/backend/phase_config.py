@@ -50,7 +50,7 @@ AgentProviderLiteral = Literal["claude", "gemini", "opencode"]
 # These are used when no model is explicitly specified
 DEFAULT_AGENT_MODELS: dict[str, str] = {
     "claude": "claude-sonnet-4-5-20250929",
-    "gemini": "gemini-2.5-pro",
+    "gemini": "gemini-3-flash-preview",
     "opencode": "anthropic/claude-sonnet-4-20250514",
 }
 
@@ -70,9 +70,8 @@ AGENT_MODEL_MAP: dict[str, dict[str, str]] = {
     },
     "gemini": {
         # Gemini models (Google)
-        "gemini-2.5-pro": "gemini-2.5-pro",
-        "gemini-2.5-flash": "gemini-2.5-flash",
-        "gemini-2.0-flash": "gemini-2.0-flash",
+        "gemini-3-flash-preview": "gemini-3-flash-preview",
+        "gemini-3-pro-preview": "gemini-3-pro-preview",
         "gemini-1.5-pro": "gemini-1.5-pro",
         "gemini-1.5-flash": "gemini-1.5-flash",
     },
@@ -86,8 +85,8 @@ AGENT_MODEL_MAP: dict[str, dict[str, str]] = {
         "openai/gpt-4-turbo": "openai/gpt-4-turbo",
         "openai/o1": "openai/o1",
         # Google via OpenCode
-        "google/gemini-2.5-pro": "google/gemini-2.5-pro",
-        "google/gemini-2.5-flash": "google/gemini-2.5-flash",
+        "google/gemini-3-flash-preview": "google/gemini-3-flash-preview",
+        "google/gemini-3-pro-preview": "google/gemini-3-pro-preview",
     },
 }
 
